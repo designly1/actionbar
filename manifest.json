@@ -1,0 +1,16 @@
+{
+    "appid":  "actionbar",
+    "version":  "1.0.0",
+    "author":  "Jay Simons",
+    "endpoint":  "https://ffxi-cdn.yaa.bz/addons/actionbar/",
+    "files":  [
+                  "actionbar.lua",
+                  "ui/bar.lua",
+                  "ui/buttons.lua",
+                  "settings.example.xml",
+                  "data/macros.example.txt",
+                  "README.md",
+                  "LICENSE.md",
+                  ".gitignore"
+              ]
+}

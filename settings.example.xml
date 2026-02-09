@@ -1,0 +1,72 @@
+<?xml version="1.1" ?>
+<!--
+    actionbar settings
+    Copy this file to data/settings.xml to use as a starting point.
+    Windower auto-generates data/settings.xml on first load with defaults.
+-->
+<settings>
+    <global>
+        <!-- Show or hide the action bars on startup (true / false) -->
+        <visible>true</visible>
+
+        <!-- Top-left pixel position of the entire bar grid on screen -->
+        <position>
+            <x>400</x>
+            <y>600</y>
+        </position>
+
+        <!-- Font size for button text (uses Consolas fixed-width font) -->
+        <font_size>9</font_size>
+
+        <!-- Character width of each button's text content.
+             Controls how wide each button appears.
+             Increase to make buttons wider; decrease to make them narrower. -->
+        <button_chars>10</button_chars>
+
+        <!-- Number of text lines per button.
+             Controls how tall each button appears.
+             Line 1 = modifier+key (e.g. C+1), Line 2 = macro title.
+             Additional lines are empty padding for extra height.
+             Use 2 for compact rectangles; increase for taller buttons. -->
+        <button_lines>2</button_lines>
+
+        <!-- Horizontal pixel distance between the start of each button.
+             Should be larger than the actual button width to leave a gap.
+             Increase if buttons overlap horizontally. -->
+        <h_step>80</h_step>
+
+        <!-- Vertical pixel distance between the start of each bar row.
+             Should be larger than the actual button height to leave a gap.
+             Increase if bar rows overlap vertically. -->
+        <v_step>36</v_step>
+
+        <!-- Fixed pixel offset added to mouse coordinates for click/hover detection.
+             Use this if clicks are consistently off by a fixed number of pixels.
+             Positive x shifts detection right; positive y shifts detection down. -->
+        <click_offset>
+            <x>0</x>
+            <y>0</y>
+        </click_offset>
+
+        <!-- Scale multiplier applied to mouse coordinates for click/hover detection.
+             Use this if clicks are off by a proportional amount (common with
+             DPI scaling, non-native resolutions, or windowed mode).
+             Values above 1.0 stretch detection outward; below 1.0 compress inward. -->
+        <click_scale>
+            <x>1.0</x>
+            <y>1.0</y>
+        </click_scale>
+    </global>
+
+    <!-- Per-character overrides: add a section with your character's name
+         to use different settings on that character. Only include the
+         settings you want to override; the rest inherit from <global>. -->
+    <!--
+    <CharacterName>
+        <position>
+            <x>200</x>
+            <y>500</y>
+        </position>
+    </CharacterName>
+    -->
+</settings>
